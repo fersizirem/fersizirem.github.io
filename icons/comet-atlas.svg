@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs><radialGradient id="bg" cx="0.5" cy="0.35" r="0.8"><stop offset="0" stop-color="#232b52"/><stop offset="1" stop-color="#121729"/></radialGradient>
+<linearGradient id="g0" gradientUnits="userSpaceOnUse" x1="192" y1="832" x2="512" y2="512"><stop offset="0" stop-color="#a9bde0" stop-opacity="0.15"/><stop offset="1" stop-color="#a9bde0"/></linearGradient>
+<linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="832" y1="832" x2="512" y2="832"><stop offset="0" stop-color="#d8c7a8" stop-opacity="0.15"/><stop offset="1" stop-color="#d8c7a8"/></linearGradient>
+<linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="352" y1="192" x2="672" y2="192"><stop offset="0" stop-color="#c6b4d6" stop-opacity="0.15"/><stop offset="1" stop-color="#c6b4d6"/></linearGradient>
+<linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="512" y1="672" x2="832" y2="352"><stop offset="0" stop-color="#d9c48f" stop-opacity="0.15"/><stop offset="1" stop-color="#d9c48f"/></linearGradient>
+</defs><rect width="1024" height="1024" fill="url(#bg)"/><g fill="#3a4260">
+<circle cx="192" cy="192" r="9"/>
+<circle cx="192" cy="352" r="9"/>
+<circle cx="352" cy="352" r="9"/>
+<circle cx="352" cy="672" r="9"/>
+<circle cx="352" cy="832" r="9"/>
+<circle cx="512" cy="352" r="9"/>
+<circle cx="672" cy="352" r="9"/>
+<circle cx="672" cy="512" r="9"/>
+</g>
+<path d="M192,832 L192,512 L512,512" fill="none" stroke="url(#g0)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="588,512 546,540 546,484" fill="#a9bde0"/>
+<circle cx="512" cy="512" r="38" fill="#a9bde0"/><circle cx="518" cy="512" r="16" fill="#f4f1e6"/>
+<path d="M832,832 L512,832" fill="none" stroke="url(#g1)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="436,832 478,804 478,860" fill="#d8c7a8"/>
+<circle cx="512" cy="832" r="38" fill="#d8c7a8"/><circle cx="506" cy="832" r="16" fill="#f4f1e6"/>
+<path d="M352,192 L672,192" fill="none" stroke="url(#g2)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="748,192 706,220 706,164" fill="#c6b4d6"/>
+<circle cx="672" cy="192" r="38" fill="#c6b4d6"/><circle cx="678" cy="192" r="16" fill="#f4f1e6"/>
+<path d="M512,672 L832,672 L832,292" fill="none" stroke="url(#g3)" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="832,193 869,248 795,248" fill="#d9c48f"/>
+<circle cx="832" cy="292" r="49" fill="#d9c48f"/><circle cx="832" cy="286" r="21" fill="#f4f1e6"/>
+</svg>

@@ -1,0 +1,29 @@
+{
+ "_note": "Only games already live on the App Store. icon must be on this site.",
+ "games": [
+  {
+   "id": "6849522186",
+   "name": {
+    "tr": "Teknik Direktör",
+    "en": "Hot Seat"
+   },
+   "line": {
+    "tr": "Futbol hocalığı oyunu",
+    "en": "Soccer manager card game"
+   },
+   "icon": "https://fersizirem.github.io/icons/hot-seat.svg"
+  },
+  {
+   "id": "6849644885",
+   "name": {
+    "tr": "Comet Atlas",
+    "en": "Comet Atlas"
+   },
+   "line": {
+    "tr": "Oklu yıldız bulmacası",
+    "en": "Arrow puzzle in the stars"
+   },
+   "icon": "https://fersizirem.github.io/icons/comet-atlas.svg"
+  }
+ ]
+}
