@@ -11,7 +11,8 @@
     "tr": "Futbol hocalığı oyunu",
     "en": "Soccer manager card game"
    },
-   "icon": "https://fersizirem.github.io/icons/hot-seat.svg"
+   "icon": "https://fersizirem.github.io/icons/hot-seat.svg",
+   "app": "hot-seat"
   },
   {
    "id": "6849644885",
@@ -23,7 +24,8 @@
     "tr": "Oklu yıldız bulmacası",
     "en": "Arrow puzzle in the stars"
    },
-   "icon": "https://fersizirem.github.io/icons/comet-atlas.svg"
+   "icon": "https://fersizirem.github.io/icons/comet-atlas.svg",
+   "app": "comet-atlas"
   }
  ]
 }
